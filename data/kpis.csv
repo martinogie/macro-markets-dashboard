@@ -1,8 +1,8 @@
 series_id,series,category,unit,as_of,value,chg_1d,chg_1m,chg_1y
-FEDFUNDS,Fed funds rate (effective),Rates,%,2026-11-30,3.89,0.01,0.01,0.0
+FEDFUNDS,Fed funds rate (effective),Rates,%,2026-12-01,3.89,0.0,0.01,0.0
 CPI_YOY,CPI inflation (YoY),Economy,%,2026-10-01,3.9135,,-0.088,0.9008
 UNRATE,Unemployment rate,Economy,%,2026-10-01,4.1,,-0.1,-0.3
 SP500,S&P 500,Markets,index,2026-12-01,7404.2,59.47,-175.87,591.57
 VIX,VIX volatility,Markets,index,2026-12-01,19.26,-2.7,-0.16,2.02
-WTI,WTI crude oil (spot),Markets,$/bbl,2026-11-24,82.24,0.82,-27.48,23.13
-EURUSD,US$ per euro,Markets,$,2026-12-01,1.0907,0.0013,-0.0265,-0.0739
+WTI,WTI crude oil (spot),Markets,$/bbl,2026-12-01,86.72,3.95,-20.84,27.25
+EURUSD,US$ per euro,Markets,$,2026-12-02,1.0856,-0.0051,-0.036,-0.0758

@@ -2144,6 +2144,7 @@ date,series_id,series,category,unit,frequency,value
 2026-11-27,EURUSD,US$ per euro,Markets,$,D,1.0957
 2026-11-30,EURUSD,US$ per euro,Markets,$,D,1.0894
 2026-12-01,EURUSD,US$ per euro,Markets,$,D,1.0907
+2026-12-02,EURUSD,US$ per euro,Markets,$,D,1.0856
 2019-01-02,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
 2019-01-03,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
 2019-01-04,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
@@ -4130,6 +4131,7 @@ date,series_id,series,category,unit,frequency,value
 2026-11-25,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.88
 2026-11-27,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.88
 2026-11-30,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
+2026-12-01,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
 2019-01-02,SP500,S&P 500,Markets,index,D,2510.03
 2019-01-03,SP500,S&P 500,Markets,index,D,2447.8899
 2019-01-04,SP500,S&P 500,Markets,index,D,2531.9399
@@ -10237,3 +10239,7 @@ date,series_id,series,category,unit,frequency,value
 2026-11-20,WTI,WTI crude oil (spot),Markets,$/bbl,D,87.59
 2026-11-23,WTI,WTI crude oil (spot),Markets,$/bbl,D,81.42
 2026-11-24,WTI,WTI crude oil (spot),Markets,$/bbl,D,82.24
+2026-11-25,WTI,WTI crude oil (spot),Markets,$/bbl,D,84.02
+2026-11-27,WTI,WTI crude oil (spot),Markets,$/bbl,D,83.44
+2026-11-30,WTI,WTI crude oil (spot),Markets,$/bbl,D,82.77
+2026-12-01,WTI,WTI crude oil (spot),Markets,$/bbl,D,86.72
