@@ -2146,6 +2146,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-01,EURUSD,US$ per euro,Markets,$,D,1.0907
 2026-12-02,EURUSD,US$ per euro,Markets,$,D,1.0856
 2026-12-03,EURUSD,US$ per euro,Markets,$,D,1.0827
+2026-12-04,EURUSD,US$ per euro,Markets,$,D,1.0801
 2019-01-02,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
 2019-01-03,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
 2019-01-04,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
@@ -4134,6 +4135,7 @@ date,series_id,series,category,unit,frequency,value
 2026-11-30,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
 2026-12-01,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
 2026-12-02,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
+2026-12-03,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
 2019-01-02,SP500,S&P 500,Markets,index,D,2510.03
 2019-01-03,SP500,S&P 500,Markets,index,D,2447.8899
 2019-01-04,SP500,S&P 500,Markets,index,D,2531.9399
@@ -8224,6 +8226,7 @@ date,series_id,series,category,unit,frequency,value
 2026-08-01,UNRATE,Unemployment rate,Economy,%,M,4.1
 2026-09-01,UNRATE,Unemployment rate,Economy,%,M,4.2
 2026-10-01,UNRATE,Unemployment rate,Economy,%,M,4.1
+2026-11-01,UNRATE,Unemployment rate,Economy,%,M,4.0
 2019-01-02,UST10Y,10-year Treasury,Rates,%,D,2.66
 2019-01-03,UST10Y,10-year Treasury,Rates,%,D,2.56
 2019-01-04,UST10Y,10-year Treasury,Rates,%,D,2.67
