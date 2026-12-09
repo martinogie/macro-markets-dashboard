@@ -6135,6 +6135,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-04,SP500,S&P 500,Markets,index,D,7297.07
 2026-12-06,SP500,S&P 500,Markets,index,D,7297.07
 2026-12-07,SP500,S&P 500,Markets,index,D,7222.54
+2026-12-08,SP500,S&P 500,Markets,index,D,7257.08
 2019-01-02,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.16
 2019-01-03,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.17
 2019-01-04,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.17
@@ -18201,6 +18202,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-03,VIX,VIX volatility,Markets,index,D,18.46
 2026-12-04,VIX,VIX volatility,Markets,index,D,21.67
 2026-12-07,VIX,VIX volatility,Markets,index,D,23.26
+2026-12-08,VIX,VIX volatility,Markets,index,D,21.83
 2019-01-02,WTI,WTI crude oil (spot),Markets,$/bbl,D,46.31
 2019-01-03,WTI,WTI crude oil (spot),Markets,$/bbl,D,46.92
 2019-01-04,WTI,WTI crude oil (spot),Markets,$/bbl,D,47.76
