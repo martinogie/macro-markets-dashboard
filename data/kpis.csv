@@ -1,13 +1,13 @@
 series_id,series,category,unit,as_of,value,chg_1d,chg_1m,chg_1y
-UST3M,3-month Treasury,Rates,%,2026-12-07,4.37,0.03,0.18,0.66
-UST2Y,2-year Treasury,Rates,%,2026-12-07,4.79,0.0,0.28,1.23
-UST10Y,10-year Treasury,Rates,%,2026-12-07,5.01,0.0,0.15,0.87
-UST30Y,30-year Treasury,Rates,%,2026-12-07,5.37,0.0,0.11,0.58
-SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,2026-12-07,0.22,0.0,-0.13,-0.36
-FEDFUNDS,Fed funds rate (effective),Rates,%,2026-12-04,3.89,0.0,0.01,0.0
+UST3M,3-month Treasury,Rates,%,2026-12-08,4.37,0.0,0.18,0.64
+UST2Y,2-year Treasury,Rates,%,2026-12-08,4.83,0.04,0.32,1.26
+UST10Y,10-year Treasury,Rates,%,2026-12-08,5.01,0.0,0.15,0.84
+UST30Y,30-year Treasury,Rates,%,2026-12-08,5.38,0.01,0.12,0.57
+SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,2026-12-08,0.18,-0.04,-0.17,-0.42
+FEDFUNDS,Fed funds rate (effective),Rates,%,2026-12-07,3.89,0.0,0.01,0.0
 CPI_YOY,CPI inflation (YoY),Economy,%,2026-10-01,3.9135,,-0.088,0.9008
 UNRATE,Unemployment rate,Economy,%,2026-11-01,4.0,,-0.1,-0.5
 SP500,S&P 500,Markets,index,2026-12-07,7222.54,-74.53,-154.32,352.14
 VIX,VIX volatility,Markets,index,2026-12-07,23.26,1.59,-2.38,7.85
 WTI,WTI crude oil (spot),Markets,$/bbl,2026-12-01,86.72,3.95,-20.84,27.25
-EURUSD,US$ per euro,Markets,$,2026-12-07,1.0865,0.0064,-0.03,-0.078
+EURUSD,US$ per euro,Markets,$,2026-12-08,1.0846,-0.0019,-0.0319,-0.0809
