@@ -1,13 +1,13 @@
 series_id,series,category,unit,as_of,value,chg_1d,chg_1m,chg_1y
-UST3M,3-month Treasury,Rates,%,2026-12-09,4.38,0.01,0.14,0.65
-UST2Y,2-year Treasury,Rates,%,2026-12-09,4.78,-0.05,0.22,1.17
-UST10Y,10-year Treasury,Rates,%,2026-12-09,4.92,-0.09,0.04,0.74
-UST30Y,30-year Treasury,Rates,%,2026-12-09,5.31,-0.07,0.05,0.51
-SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,2026-12-09,0.14,-0.04,-0.18,-0.43
-FEDFUNDS,Fed funds rate (effective),Rates,%,2026-12-08,3.89,0.0,0.01,0.0
-CPI_YOY,CPI inflation (YoY),Economy,%,2026-10-01,3.9135,,-0.088,0.9008
+UST3M,3-month Treasury,Rates,%,2026-12-10,4.36,-0.02,0.06,0.67
+UST2Y,2-year Treasury,Rates,%,2026-12-10,4.78,0.0,0.05,1.24
+UST10Y,10-year Treasury,Rates,%,2026-12-10,4.93,0.01,-0.05,0.8
+UST30Y,30-year Treasury,Rates,%,2026-12-10,5.3,-0.01,-0.05,0.52
+SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,2026-12-10,0.15,0.01,-0.1,-0.44
+FEDFUNDS,Fed funds rate (effective),Rates,%,2026-12-09,3.89,0.0,0.01,0.0
+CPI_YOY,CPI inflation (YoY),Economy,%,2026-11-01,3.677,,-0.2365,0.9976
 UNRATE,Unemployment rate,Economy,%,2026-11-01,4.0,,-0.1,-0.5
-SP500,S&P 500,Markets,index,2026-12-09,7258.07,0.99,-291.87,417.56
-VIX,VIX volatility,Markets,index,2026-12-09,20.73,-1.1,0.81,3.8
+SP500,S&P 500,Markets,index,2026-12-10,7046.57,-211.5,-474.36,159.89
+VIX,VIX volatility,Markets,index,2026-12-10,26.23,5.5,6.77,10.46
 WTI,WTI crude oil (spot),Markets,$/bbl,2026-12-08,84.21,0.63,-10.16,25.17
-EURUSD,US$ per euro,Markets,$,2026-12-09,1.088,0.0034,-0.0313,-0.0757
+EURUSD,US$ per euro,Markets,$,2026-12-10,1.0855,-0.0025,-0.0359,-0.0779

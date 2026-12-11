@@ -116,6 +116,7 @@ date,series_id,series,category,unit,frequency,value
 2026-08-01,CPI_YOY,CPI inflation (YoY),Economy,%,M,3.6936
 2026-09-01,CPI_YOY,CPI inflation (YoY),Economy,%,M,4.0015
 2026-10-01,CPI_YOY,CPI inflation (YoY),Economy,%,M,3.9135
+2026-11-01,CPI_YOY,CPI inflation (YoY),Economy,%,M,3.677
 2019-01-02,EURUSD,US$ per euro,Markets,$,D,1.1397
 2019-01-03,EURUSD,US$ per euro,Markets,$,D,1.1348
 2019-01-04,EURUSD,US$ per euro,Markets,$,D,1.1403
@@ -2150,6 +2151,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-07,EURUSD,US$ per euro,Markets,$,D,1.0865
 2026-12-08,EURUSD,US$ per euro,Markets,$,D,1.0846
 2026-12-09,EURUSD,US$ per euro,Markets,$,D,1.088
+2026-12-10,EURUSD,US$ per euro,Markets,$,D,1.0855
 2019-01-02,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
 2019-01-03,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
 2019-01-04,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
@@ -4142,6 +4144,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-04,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
 2026-12-07,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
 2026-12-08,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
+2026-12-09,FEDFUNDS,Fed funds rate (effective),Rates,%,D,3.89
 2019-01-02,SP500,S&P 500,Markets,index,D,2510.03
 2019-01-03,SP500,S&P 500,Markets,index,D,2447.8899
 2019-01-04,SP500,S&P 500,Markets,index,D,2531.9399
@@ -6139,6 +6142,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-07,SP500,S&P 500,Markets,index,D,7222.54
 2026-12-08,SP500,S&P 500,Markets,index,D,7257.08
 2026-12-09,SP500,S&P 500,Markets,index,D,7258.07
+2026-12-10,SP500,S&P 500,Markets,index,D,7046.57
 2019-01-02,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.16
 2019-01-03,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.17
 2019-01-04,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.17
@@ -8124,6 +8128,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-07,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.22
 2026-12-08,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.18
 2026-12-09,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.14
+2026-12-10,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.15
 2017-01-01,UNRATE,Unemployment rate,Economy,%,M,4.7
 2017-02-01,UNRATE,Unemployment rate,Economy,%,M,4.6
 2017-03-01,UNRATE,Unemployment rate,Economy,%,M,4.4
@@ -10227,6 +10232,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-07,UST10Y,10-year Treasury,Rates,%,D,5.01
 2026-12-08,UST10Y,10-year Treasury,Rates,%,D,5.01
 2026-12-09,UST10Y,10-year Treasury,Rates,%,D,4.92
+2026-12-10,UST10Y,10-year Treasury,Rates,%,D,4.93
 2019-01-02,UST2Y,2-year Treasury,Rates,%,D,2.5
 2019-01-03,UST2Y,2-year Treasury,Rates,%,D,2.39
 2019-01-04,UST2Y,2-year Treasury,Rates,%,D,2.5
@@ -12212,6 +12218,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-07,UST2Y,2-year Treasury,Rates,%,D,4.79
 2026-12-08,UST2Y,2-year Treasury,Rates,%,D,4.83
 2026-12-09,UST2Y,2-year Treasury,Rates,%,D,4.78
+2026-12-10,UST2Y,2-year Treasury,Rates,%,D,4.78
 2019-01-02,UST30Y,30-year Treasury,Rates,%,D,2.97
 2019-01-03,UST30Y,30-year Treasury,Rates,%,D,2.92
 2019-01-04,UST30Y,30-year Treasury,Rates,%,D,2.98
@@ -14197,6 +14204,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-07,UST30Y,30-year Treasury,Rates,%,D,5.37
 2026-12-08,UST30Y,30-year Treasury,Rates,%,D,5.38
 2026-12-09,UST30Y,30-year Treasury,Rates,%,D,5.31
+2026-12-10,UST30Y,30-year Treasury,Rates,%,D,5.3
 2019-01-02,UST3M,3-month Treasury,Rates,%,D,2.42
 2019-01-03,UST3M,3-month Treasury,Rates,%,D,2.41
 2019-01-04,UST3M,3-month Treasury,Rates,%,D,2.42
@@ -16182,6 +16190,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-07,UST3M,3-month Treasury,Rates,%,D,4.37
 2026-12-08,UST3M,3-month Treasury,Rates,%,D,4.37
 2026-12-09,UST3M,3-month Treasury,Rates,%,D,4.38
+2026-12-10,UST3M,3-month Treasury,Rates,%,D,4.36
 2019-01-02,VIX,VIX volatility,Markets,index,D,23.22
 2019-01-03,VIX,VIX volatility,Markets,index,D,25.45
 2019-01-04,VIX,VIX volatility,Markets,index,D,21.38
@@ -18212,6 +18221,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-07,VIX,VIX volatility,Markets,index,D,23.26
 2026-12-08,VIX,VIX volatility,Markets,index,D,21.83
 2026-12-09,VIX,VIX volatility,Markets,index,D,20.73
+2026-12-10,VIX,VIX volatility,Markets,index,D,26.23
 2019-01-02,WTI,WTI crude oil (spot),Markets,$/bbl,D,46.31
 2019-01-03,WTI,WTI crude oil (spot),Markets,$/bbl,D,46.92
 2019-01-04,WTI,WTI crude oil (spot),Markets,$/bbl,D,47.76
