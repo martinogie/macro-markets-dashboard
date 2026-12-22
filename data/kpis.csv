@@ -7,6 +7,6 @@ SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,2026-12-21,0.16,-0.01,-0.13,-0.52
 FEDFUNDS,Fed funds rate (effective),Rates,%,2026-12-18,4.14,0.0,0.26,0.5
 CPI_YOY,CPI inflation (YoY),Economy,%,2026-11-01,3.677,,-0.2365,0.9976
 UNRATE,Unemployment rate,Economy,%,2026-11-01,4.0,,-0.1,-0.5
-SP500,S&P 500,Markets,index,2026-12-18,7301.33,104.73,-22.3,526.57
-VIX,VIX volatility,Markets,index,2026-12-18,17.39,-2.99,-7.17,0.52
+SP500,S&P 500,Markets,index,2026-12-21,7349.16,47.83,438.77,514.66
+VIX,VIX volatility,Markets,index,2026-12-21,17.0,-0.39,-18.89,2.09
 EURUSD,US$ per euro,Markets,$,2026-12-21,1.0707,0.0003,-0.0283,-0.1005
