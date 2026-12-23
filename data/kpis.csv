@@ -4,9 +4,9 @@ UST2Y,2-year Treasury,Rates,%,2026-12-22,4.85,-0.01,0.22,1.41
 UST10Y,10-year Treasury,Rates,%,2026-12-22,5.02,0.0,0.1,0.85
 UST30Y,30-year Treasury,Rates,%,2026-12-22,5.41,0.0,0.1,0.57
 SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,2026-12-22,0.17,0.01,-0.12,-0.56
-FEDFUNDS,Fed funds rate (effective),Rates,%,2026-12-21,4.14,0.0,0.26,0.5
+FEDFUNDS,Fed funds rate (effective),Rates,%,2026-12-22,4.14,0.0,0.26,0.5
 CPI_YOY,CPI inflation (YoY),Economy,%,2026-11-01,3.677,,-0.2365,0.9976
 UNRATE,Unemployment rate,Economy,%,2026-11-01,4.0,,-0.1,-0.5
 SP500,S&P 500,Markets,index,2026-12-22,7318.07,-31.09,407.68,439.58
 VIX,VIX volatility,Markets,index,2026-12-22,17.35,0.35,-18.54,3.27
-EURUSD,US$ per euro,Markets,$,2026-12-22,1.069,-0.0017,-0.03,-0.1055
+EURUSD,US$ per euro,Markets,$,2026-12-23,1.0678,-0.0012,-0.0261,-0.1108
