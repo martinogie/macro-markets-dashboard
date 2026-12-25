@@ -9,4 +9,4 @@ CPI_YOY,CPI inflation (YoY),Economy,%,2026-11-01,3.677,,-0.2365,0.9976
 UNRATE,Unemployment rate,Economy,%,2026-11-01,4.0,,-0.1,-0.5
 SP500,S&P 500,Markets,index,2026-12-24,7430.93,52.49,229.84,498.88
 VIX,VIX volatility,Markets,index,2026-12-24,14.82,-0.86,-11.54,1.35
-EURUSD,US$ per euro,Markets,$,2026-12-23,1.0678,-0.0012,-0.0261,-0.1108
+EURUSD,US$ per euro,Markets,$,2026-12-24,1.0695,0.0017,-0.0268,-0.1092
