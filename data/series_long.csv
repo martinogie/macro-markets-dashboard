@@ -2165,6 +2165,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-28,EURUSD,US$ per euro,Markets,$,D,1.0677
 2026-12-29,EURUSD,US$ per euro,Markets,$,D,1.0662
 2026-12-30,EURUSD,US$ per euro,Markets,$,D,1.0597
+2026-12-31,EURUSD,US$ per euro,Markets,$,D,1.0585
 2019-01-02,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
 2019-01-03,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
 2019-01-04,FEDFUNDS,Fed funds rate (effective),Rates,%,D,2.4
@@ -4171,6 +4172,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-24,FEDFUNDS,Fed funds rate (effective),Rates,%,D,4.14
 2026-12-28,FEDFUNDS,Fed funds rate (effective),Rates,%,D,4.14
 2026-12-29,FEDFUNDS,Fed funds rate (effective),Rates,%,D,4.14
+2026-12-30,FEDFUNDS,Fed funds rate (effective),Rates,%,D,4.14
 2019-01-02,SP500,S&P 500,Markets,index,D,2510.03
 2019-01-03,SP500,S&P 500,Markets,index,D,2447.8899
 2019-01-04,SP500,S&P 500,Markets,index,D,2531.9399
@@ -8181,6 +8183,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-28,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.19
 2026-12-29,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.22
 2026-12-30,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.23
+2026-12-31,SPREAD_10Y2Y,10y minus 2y spread,Rates,pp,D,0.23
 2017-01-01,UNRATE,Unemployment rate,Economy,%,M,4.7
 2017-02-01,UNRATE,Unemployment rate,Economy,%,M,4.6
 2017-03-01,UNRATE,Unemployment rate,Economy,%,M,4.4
@@ -10298,6 +10301,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-28,UST10Y,10-year Treasury,Rates,%,D,5.04
 2026-12-29,UST10Y,10-year Treasury,Rates,%,D,5.07
 2026-12-30,UST10Y,10-year Treasury,Rates,%,D,5.06
+2026-12-31,UST10Y,10-year Treasury,Rates,%,D,5.21
 2019-01-02,UST2Y,2-year Treasury,Rates,%,D,2.5
 2019-01-03,UST2Y,2-year Treasury,Rates,%,D,2.39
 2019-01-04,UST2Y,2-year Treasury,Rates,%,D,2.5
@@ -12297,6 +12301,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-28,UST2Y,2-year Treasury,Rates,%,D,4.85
 2026-12-29,UST2Y,2-year Treasury,Rates,%,D,4.85
 2026-12-30,UST2Y,2-year Treasury,Rates,%,D,4.83
+2026-12-31,UST2Y,2-year Treasury,Rates,%,D,4.98
 2019-01-02,UST30Y,30-year Treasury,Rates,%,D,2.97
 2019-01-03,UST30Y,30-year Treasury,Rates,%,D,2.92
 2019-01-04,UST30Y,30-year Treasury,Rates,%,D,2.98
@@ -14296,6 +14301,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-28,UST30Y,30-year Treasury,Rates,%,D,5.44
 2026-12-29,UST30Y,30-year Treasury,Rates,%,D,5.46
 2026-12-30,UST30Y,30-year Treasury,Rates,%,D,5.47
+2026-12-31,UST30Y,30-year Treasury,Rates,%,D,5.59
 2019-01-02,UST3M,3-month Treasury,Rates,%,D,2.42
 2019-01-03,UST3M,3-month Treasury,Rates,%,D,2.41
 2019-01-04,UST3M,3-month Treasury,Rates,%,D,2.42
@@ -16295,6 +16301,7 @@ date,series_id,series,category,unit,frequency,value
 2026-12-28,UST3M,3-month Treasury,Rates,%,D,4.5
 2026-12-29,UST3M,3-month Treasury,Rates,%,D,4.47
 2026-12-30,UST3M,3-month Treasury,Rates,%,D,4.46
+2026-12-31,UST3M,3-month Treasury,Rates,%,D,4.46
 2019-01-02,VIX,VIX volatility,Markets,index,D,23.22
 2019-01-03,VIX,VIX volatility,Markets,index,D,25.45
 2019-01-04,VIX,VIX volatility,Markets,index,D,21.38
